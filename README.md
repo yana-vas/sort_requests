@@ -115,3 +115,6 @@ streamlit run app.py
 След това отворете http://localhost:8501
 
 (Ще бъде добавен и `docker compose up`.)
+
+
+Автор: Яна Василева – 4MI0600494
